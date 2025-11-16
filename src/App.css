@@ -1,0 +1,24 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Rubik, sans-serif;
+  background-color: rgba(12, 4, 23, 1);
+  max-width: 1700px;
+  min-height: 100vh;
+}
+
+.container {
+  max-width: 1700;
+  margin: 0 auto;
+}
+h1,
+span {
+  margin: 0;
+  padding: 0;
+}
+button {
+  cursor: pointer;
+}

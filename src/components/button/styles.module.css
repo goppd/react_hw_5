@@ -1,0 +1,42 @@
+.form {
+  display: flex;
+  gap: 18px;
+  margin-top: 32px;
+  align-items: center;
+  padding: 36px 57px;
+  justify-content: center;
+  border: 3px solid rgba(30, 215, 96, 1);
+  border-radius: 65px;
+  width: 446px;
+  height: 175px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.btn {
+  width: 97px;
+  height: 98px;
+  border: none;
+  border-radius: 27px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: #000;
+}
+
+.btn:hover {
+  transform: translateY(-10px);
+  background-color: rgba(17, 129, 241, 1);
+}
+
+.btn:active {
+  transform: translateY(-2px);
+  /* background-color: (17, 129, 241, 1); */
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+  color: #000;
+}
